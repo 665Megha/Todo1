@@ -1,0 +1,51 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #577cc5;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task {
+    background: #99b9da;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.task a {
+    color: rgb(22, 1, 1);
+    text-decoration: none;
+}
